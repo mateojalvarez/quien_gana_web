@@ -15,7 +15,7 @@ export default function NotFound() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="notfound__art"
-          src="/assets/img/clay/esfera-tomate.webp"
+          src="/assets/img/clay/asterisco-tomate.webp"
           alt=""
           aria-hidden="true"
           width={148}
